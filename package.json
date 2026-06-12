@@ -1,0 +1,23 @@
+{
+  "name": "discord-ticket-bot",
+  "version": "1.0.0",
+  "description": "Sistema de tickets para Discord com Discord.js v14 e MongoDB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "mongoose": "^8.5.0",
+    "dotenv": "^16.4.5",
+    "html-to-text": "^9.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
